@@ -13,9 +13,6 @@
 	&:hover {
 		background-color: $button-background-color-hovered;
 	}
-	&:active {
-		background-color: $button-background-color-pressed;
-	}
 	&:focus {
 		background-color: $button-background-color-focused;
 	}
@@ -24,6 +21,9 @@
 	}
 	&:focus-within {
 		background-color: $button-background-color-focused;
+	}
+	&:active {
+		background-color: $button-background-color-pressed;
 	}
 	&:disabled {
 		background-color: $button-background-color-disabled;
