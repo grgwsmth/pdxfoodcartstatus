@@ -1,0 +1,21 @@
+@import "./variables.scss";
+
+.pod-status {
+	display: inline-block;
+	padding: $podstatus-padding-vertical $podstatus-padding-horizontal;
+	border-radius: $podstatus-border-radius;
+	border: $podstatus-border;
+	color: $podstatus-color;
+	font-size: $podstatus-font-size;
+	line-height: $podstatus-line-height;
+	font-weight: $podstatus-font-weight;
+	text-transform: $podstatus-text-transform;
+}
+
+.pod-status-open {
+	background-color: $podstatus-background-color-open;
+}
+
+.pod-status-closed {
+	background-color: $podstatus-background-color-closed;
+}
