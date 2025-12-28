@@ -5,14 +5,16 @@
 $primary-color: #646cff;
 $secondary-color: #535bf2;
 $text-color: #213547;
-$background-color: #ffffff;
+$background-color: #fff;
 $font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
 
+// Type styles
+
 // Button
-$button-background-color: #60403b;
-$button-background-color-hovered: #442b27;
-$button-background-color-focused: #442b27;
-$button-background-color-pressed: #251917;
+$button-background-color: #00449e;
+$button-background-color-hovered: #002d6a;
+$button-background-color-focused: #002d6a;
+$button-background-color-pressed: #000;
 $button-background-color-disabled: #999;
 $button-color: white;
 $button-padding-vertical: 0.75rem;

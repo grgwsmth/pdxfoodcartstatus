@@ -1,15 +1,11 @@
 @import "./variables.scss";
 
 * {
-	margin: 0;
-	padding: 0;
 	box-sizing: border-box;
 }
 
 body {
 	font-family: $font-family;
-	line-height: 1.5;
-	font-weight: 400;
 	color: $text-color;
 	background-color: $background-color;
 	font-synthesis: none;
@@ -21,4 +17,129 @@ body {
 #root {
 	width: 100%;
 	min-height: 100vh;
+	text-align: center;
+}
+
+h1,
+h2,
+h3 {
+	margin-top: 0;
+	margin-bottom: 0.25rem;
+}
+
+p {
+	margin-top: 0;
+	margin-bottom: 1rem;
+}
+
+img {
+	width: 100%;
+	max-width: 100%;
+	height: auto;
+}
+
+// Container for building HTML components first
+.working {
+	padding: 2rem;
+}
+
+// Some basic Tachyons style spacing
+
+.ma0 {
+	margin: 0 0 0 0;
+}
+.mt0 {
+	margin-top: 0;
+}
+.mr0 {
+	margin-right: 0;
+}
+.mb0 {
+	margin-bottom: 0;
+}
+.ml0 {
+	margin-left: 0;
+}
+
+// Tachyons approach for font sizes, weights, and line heights
+
+// Sizes
+.f1 {
+	// 28px
+	font-size: 1.75rem;
+}
+.f2 {
+	// 24px
+	font-size: 1.5rem;
+}
+.f3 {
+	// 20px
+	font-size: 1.25rem;
+}
+.f4 {
+	// 16px
+	font-size: 1rem;
+}
+.f5 {
+	// 14px
+	font-size: 0.875rem;
+}
+
+// Weights
+.fw1 {
+	// Medium
+	font-weight: 500;
+}
+.fw2 {
+	// Bold
+	font-weight: 700;
+}
+.fw3 {
+	// Extra bold
+	font-weight: 800;
+}
+
+// Line heights
+.lh-solid {
+	line-height: 1;
+}
+.lh-title {
+	line-height: 1.25;
+}
+.lh-copy {
+	line-height: 1.5;
+}
+
+// Select
+
+.select__number {
+	display: flex;
+	gap: 0.75rem;
+	align-items: center;
+	margin-bottom: 1.5rem;
+	svg {
+		margin-top: 0.5rem;
+	}
+}
+.select__container {
+	display: block;
+}
+.select__label {
+	display: block;
+	margin-bottom: 0.5rem;
+}
+.select__dropdown {
+	display: block;
+	padding: 0.25rem;
+	min-width: 300px;
+}
+
+// Card component styles
+
+.card {
+	background-color: white;
+	box-shadow: 0 1px 8px 0 rgba(0, 0, 0, 0.1);
+	border-radius: 8px;
+	padding: 1rem;
+	margin-bottom: 1.5rem;
 }

@@ -1,6 +1,29 @@
 # PDX Carts
 
-A modern React application built with Vite, featuring SCSS support and a clean development workflow.
+This is a POC to practice building a React app in Cursor.
+
+## Project details
+
+Portland has a lot of food cart pods. A "pod" is a collection of multiple food carts in a single location. It's a difficult to discover which carts in any given pod are open at any given time. There is minimal information available via Google. Some carts have Facebook or Instagram feeds that may or may not show current information.
+
+This app is still under construction. When it's live, it would allow customers to:
+
+1. Select a participating food cart pod in Portland, by name or location
+2. Filter the carts in that pod, either by name or open/closed status
+3. View menus, info, and regular hours for each cart
+4. Most important: see if they're open **right now**
+
+Cart owners (if they choose to participate) would:
+
+1. Get a site login (username/password)
+2. Access a single account screen where they can:
+   -  Update menu and regular hours
+   -  Add any helpful information
+   -  Most important: set their "current status" to open or closed, in real time
+
+Most of the time, a cart's regular posted hours will let customers know if they're open. If you live in Portland, you know that a cart's regular posted hours are only slightly helpful. Carts tend to close if the weather is bad, or if the flow of customers is very slow.
+
+Imagine a single site where customers could find the current status of any food cart in the city! That's the eventual goal of this app. During the build & test phase, I'll use fake accounts to test and verify its function.
 
 ## Project Structure
 
