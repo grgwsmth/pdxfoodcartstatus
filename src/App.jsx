@@ -5,17 +5,20 @@ import ButtonGroup from "./components/ButtonGroup";
 import PodStatus from "./components/PodStatus";
 import PodCard from "./components/PodCard";
 import Select from "./components/Select";
+import Card from "./components/Card";
 
 function App() {
 	return (
 		<div className="app">
 			<header>
-				<div className="card">
-					<h1 className="f1 fw3 lh-title">PDX Food Cart Pod Status</h1>
-					<p className="f4 fw1 lh-copy">
-						Introduction Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
-						eiusmod tempor incididunt ut labore et dolore magna aliqua.
-					</p>
+				<Card
+					title="PDX Food Cart Pod Status"
+					titleTag="h1"
+					titleClassName="f1 fw3 lh-title"
+					titleButton={<Button>Cart owner login</Button>}
+					description="Introduction Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+					descriptionClassName="f4 fw1 lh-copy"
+				>
 					<div className="select__number">
 						<svg
 							width="38"
@@ -66,7 +69,7 @@ function App() {
 							]}
 						/>
 					</div>
-				</div>
+				</Card>
 			</header>
 			<PodCard
 				name="Frank"
