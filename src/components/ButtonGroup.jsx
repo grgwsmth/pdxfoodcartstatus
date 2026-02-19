@@ -1,11 +1,16 @@
 import React from "react";
-import "../styles/ButtonGroup.scss";
+import styled from "styled-components";
+
+const StyledButtonGroup = styled.div`
+	display: flex;
+	gap: var(--button-group-spacing);
+`;
 
 function ButtonGroup({ children, className = "", ...props }) {
 	return (
-		<div className={`button-group ${className}`.trim()} {...props}>
+		<StyledButtonGroup className={className.trim() || undefined} {...props}>
 			{children}
-		</div>
+		</StyledButtonGroup>
 	);
 }
 

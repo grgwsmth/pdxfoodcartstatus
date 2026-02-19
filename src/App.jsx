@@ -1,5 +1,5 @@
 import React from "react";
-import "./styles/App.scss";
+import styled from "styled-components";
 import Button from "./components/Button";
 import ButtonGroup from "./components/ButtonGroup";
 import PodStatus from "./components/PodStatus";
@@ -7,9 +7,31 @@ import PodCard from "./components/PodCard";
 import Select from "./components/Select";
 import Card from "./components/Card";
 
+const StyledApp = styled.div`
+	padding: 1rem;
+	width: 100%;
+	max-width: 800px;
+	min-width: 375px;
+	margin: 0 auto;
+	text-align: left;
+	min-height: 100vh;
+	background-color: #f6f6f6;
+`;
+
+const StyledSelectNumber = styled.div`
+	display: flex;
+	gap: 0.75rem;
+	align-items: center;
+	margin-bottom: 1.5rem;
+
+	svg {
+		margin-top: 0.5rem;
+	}
+`;
+
 function App() {
 	return (
-		<div className="app">
+		<StyledApp>
 			<header>
 				<Card
 					title="PDX Food Cart Pod Status"
@@ -19,7 +41,7 @@ function App() {
 					description="Introduction Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
 					descriptionClassName="f4 fw1 lh-copy"
 				>
-					<div className="select__number">
+					<StyledSelectNumber>
 						<svg
 							width="38"
 							height="38"
@@ -44,8 +66,8 @@ function App() {
 								{ value: "Location Name", label: "Location Name" },
 							]}
 						/>
-					</div>
-					<div className="select__number">
+					</StyledSelectNumber>
+					<StyledSelectNumber>
 						<svg
 							width="38"
 							height="38"
@@ -68,88 +90,88 @@ function App() {
 								{ value: "Open - Closed", label: "Open - Closed" },
 							]}
 						/>
-					</div>
+					</StyledSelectNumber>
 				</Card>
+				<PodCard
+					name="Frank"
+					status="open"
+					image="/src/img/sample-cart.jpg"
+					imageAlt="Sample food cart"
+					description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+				>
+					<ButtonGroup>
+						<Button>Menu</Button>
+						<Button>Regular hours</Button>
+						<Button>More info</Button>
+					</ButtonGroup>
+				</PodCard>
+				<PodCard
+					name="Todd"
+					status="open"
+					image="/src/img/sample-cart.jpg"
+					imageAlt="Sample food cart"
+					description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+				>
+					<ButtonGroup>
+						<Button>Menu</Button>
+						<Button>Regular hours</Button>
+						<Button>More info</Button>
+					</ButtonGroup>
+				</PodCard>
+				<PodCard
+					name="Mary"
+					status="open"
+					image="/src/img/sample-cart.jpg"
+					imageAlt="Sample food cart"
+					description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+				>
+					<ButtonGroup>
+						<Button>Menu</Button>
+						<Button>Regular hours</Button>
+						<Button>More info</Button>
+					</ButtonGroup>
+				</PodCard>
+				<PodCard
+					name="Betty"
+					status="open"
+					image="/src/img/sample-cart.jpg"
+					imageAlt="Sample food cart"
+					description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+				>
+					<ButtonGroup>
+						<Button>Menu</Button>
+						<Button>Regular hours</Button>
+						<Button>More info</Button>
+					</ButtonGroup>
+				</PodCard>
+				<PodCard
+					name="Alice"
+					status="closed"
+					image="/src/img/sample-cart.jpg"
+					imageAlt="Sample food cart"
+					description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+				>
+					<ButtonGroup>
+						<Button>Menu</Button>
+						<Button>Regular hours</Button>
+						<Button>More info</Button>
+					</ButtonGroup>
+				</PodCard>
+				<PodCard
+					name="Dolly"
+					status="closed"
+					image="/src/img/sample-cart.jpg"
+					imageAlt="Sample food cart"
+					description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+				>
+					<ButtonGroup>
+						<Button>Menu</Button>
+						<Button>Regular hours</Button>
+						<Button>More info</Button>
+					</ButtonGroup>
+				</PodCard>
 			</header>
-			<PodCard
-				name="Frank"
-				status="open"
-				image="/src/img/sample-cart.jpg"
-				imageAlt="Sample food cart"
-				description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-			>
-				<ButtonGroup>
-					<Button>Menu</Button>
-					<Button>Regular hours</Button>
-					<Button>More info</Button>
-				</ButtonGroup>
-			</PodCard>
-			<PodCard
-				name="Todd"
-				status="open"
-				image="/src/img/sample-cart.jpg"
-				imageAlt="Sample food cart"
-				description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-			>
-				<ButtonGroup>
-					<Button>Menu</Button>
-					<Button>Regular hours</Button>
-					<Button>More info</Button>
-				</ButtonGroup>
-			</PodCard>
-			<PodCard
-				name="Mary"
-				status="open"
-				image="/src/img/sample-cart.jpg"
-				imageAlt="Sample food cart"
-				description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-			>
-				<ButtonGroup>
-					<Button>Menu</Button>
-					<Button>Regular hours</Button>
-					<Button>More info</Button>
-				</ButtonGroup>
-			</PodCard>
-			<PodCard
-				name="Betty"
-				status="open"
-				image="/src/img/sample-cart.jpg"
-				imageAlt="Sample food cart"
-				description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-			>
-				<ButtonGroup>
-					<Button>Menu</Button>
-					<Button>Regular hours</Button>
-					<Button>More info</Button>
-				</ButtonGroup>
-			</PodCard>
-			<PodCard
-				name="Alice"
-				status="closed"
-				image="/src/img/sample-cart.jpg"
-				imageAlt="Sample food cart"
-				description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-			>
-				<ButtonGroup>
-					<Button>Menu</Button>
-					<Button>Regular hours</Button>
-					<Button>More info</Button>
-				</ButtonGroup>
-			</PodCard>
-			<PodCard
-				name="Dolly"
-				status="closed"
-				image="/src/img/sample-cart.jpg"
-				imageAlt="Sample food cart"
-				description="Food cart description. Add a max character limit. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-			>
-				<ButtonGroup>
-					<Button>Menu</Button>
-					<Button>Regular hours</Button>
-					<Button>More info</Button>
-				</ButtonGroup>
-			</PodCard>
-		</div>
+		</StyledApp>
 	);
 }
 

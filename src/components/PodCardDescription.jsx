@@ -1,11 +1,13 @@
 import React from "react";
-import "../styles/PodCard.scss";
+import styled from "styled-components";
+
+const StyledPodCardDescription = styled.p``;
 
 function PodCardDescription({ children, className = "", ...props }) {
 	return (
-		<p className={`podcard__description f4 fw1 lh-copy ${className}`.trim()} {...props}>
+		<StyledPodCardDescription className={`f4 fw1 lh-copy ${className}`.trim()} {...props}>
 			{children}
-		</p>
+		</StyledPodCardDescription>
 	);
 }
 

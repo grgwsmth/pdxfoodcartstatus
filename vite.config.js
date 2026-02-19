@@ -8,12 +8,4 @@ export default defineConfig({
 		outDir: "dist",
 		sourcemap: true,
 	},
-	css: {
-		preprocessorOptions: {
-			scss: {
-				// SCSS options can be configured here
-				// Variables can be imported explicitly in your SCSS files
-			},
-		},
-	},
 });
