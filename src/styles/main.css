@@ -1,54 +1,121 @@
 @import "tachyons/css/tachyons.css";
 
-/* Custom CSS variables */
+/*
+Adding styles on top of Tachyons for 
+more customization, and for color palettes 
+(to facilitate theming)
+*/
+
+/* Variables */
 :root {
-	--primary-color: #646cff;
-	--secondary-color: #535bf2;
 	--text-color: #213547;
-	--background-color: #fff;
-	--font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+	--background-color: #f6f6f6;
+	--font-family: "Outfit", sans-serif;
 
-	--button-background-color: #00449e;
-	--button-background-color-hovered: #002d6a;
-	--button-background-color-focused: #002d6a;
-	--button-background-color-pressed: #000;
-	--button-background-color-disabled: #999;
-	--button-color: white;
-	--button-padding-vertical: 0.75rem;
-	--button-padding-horizontal: 1.5rem;
-	--button-border: none;
-	--button-border-radius: 1000px;
-	--button-font-size: 0.875rem;
-	--button-line-height: 1;
-	--button-font-weight: 700;
-
+	/* Button colors */
+	/* Tachyons navy: 001b44 */
+	--button-bg-color-hovered: #001b44;
+	--button-bg-color-focused: #001b44;
+	--button-bg-color-pressed: #000;
+	--button-bg-color-disabled: #999;
 	--button-group-spacing: 0.5rem;
-
-	--podstatus-background-color-open: green;
-	--podstatus-background-color-closed: red;
-	--podstatus-color: white;
-	--podstatus-padding-vertical: 0.5rem;
-	--podstatus-padding-horizontal: 0.5rem;
-	--podstatus-border: none;
-	--podstatus-border-radius: 4px;
-	--podstatus-font-size: 0.75rem;
-	--podstatus-line-height: 1;
-	--podstatus-font-weight: 700;
-	--podstatus-text-transform: uppercase;
 }
 
-* {
+/* Button interactive states (used with Tachyons base classes) */
+.button:hover {
+	background-color: var(--button-bg-color-hovered);
+}
+.button:focus,
+.button:focus-visible,
+.button:focus-within {
+	background-color: var(--button-bg-color-focused);
+}
+.button:active {
+	background-color: var(--button-bg-color-pressed);
+}
+.button:disabled {
+	background-color: var(--button-bg-color-disabled);
+}
+
+.button-group {
+	display: flex;
+	gap: var(--button-group-spacing);
+}
+
+.card {
+	background-color: white;
+	box-shadow: 0 1px 8px 0 rgba(0, 0, 0, 0.1);
+	border-radius: 8px;
+	padding: 1rem;
+	margin-bottom: 1.5rem;
+}
+.card__title-container {
+	display: flex;
+	margin-bottom: 1rem;
+	flex-direction: column;
+}
+@media (min-width: 650px) {
+	.card__title-container {
+		flex-direction: row;
+		justify-content: space-between;
+		align-items: center;
+	}
+}
+.card__title-button {
+	margin-left: 0;
+	margin-top: 0.5rem;
+	text-align: left;
+}
+@media (min-width: 650px) {
+	.card__title-button {
+		margin-left: 1rem;
+		margin-top: 0;
+		text-align: right;
+	}
+}
+
+.select__container {
+	display: block;
+}
+.select__label {
+	display: block;
+	margin-bottom: 0.5rem;
+}
+.select__dropdown {
+	display: block;
+	padding: 0.25rem;
+	min-width: 200px;
+}
+
+/* Basic resets */
+*,
+*:before,
+*:after {
+	margin: 0;
+	padding: 0;
 	box-sizing: border-box;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+li {
+	margin: 0;
+	padding: 0;
 }
 
 body {
 	font-family: var(--font-family);
-	color: var(--text-color);
-	background-color: var(--background-color);
+	font-style: normal;
+	font-optical-sizing: auto;
 	font-synthesis: none;
 	text-rendering: optimizeLegibility;
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;
+	color: var(--text-color);
+	background-color: var(--background-color);
 }
 
 #root {
@@ -57,24 +124,11 @@ body {
 	text-align: center;
 }
 
-h1,
-h2,
-h3 {
-	margin-top: 0;
-	margin-bottom: 0.25rem;
-}
-
-p {
-	margin-top: 0;
-	margin-bottom: 1rem;
-}
-
-img {
+.container {
+	padding: 1rem;
 	width: 100%;
-	max-width: 100%;
-	height: auto;
-}
-
-.working {
-	padding: 2rem;
+	max-width: 800px;
+	min-width: 375px;
+	margin: 0 auto;
+	text-align: left;
 }

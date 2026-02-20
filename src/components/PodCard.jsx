@@ -1,34 +1,25 @@
 import React from "react";
-import styled from "styled-components";
-import PodName from "./PodName";
-import PodCardImage from "./PodCardImage";
-import PodCardDescription from "./PodCardDescription";
+import Tag from "./Tag";
+import Button from "./Button";
 
-const StyledPodCard = styled.div`
-	background-color: white;
-	box-shadow: 0 1px 8px 0 rgba(0, 0, 0, 0.1);
-	border-radius: 8px;
-	padding: 1rem;
-	margin-bottom: 1.5rem;
-`;
-
-function PodCard({
-	name,
-	status,
-	image,
-	imageAlt,
-	description,
-	children,
-	className = "",
-	...props
-}) {
+function PodCard({ podname, status, image, alt, description }) {
 	return (
-		<StyledPodCard className={className.trim() || undefined} {...props}>
-			{name && <PodName name={name} status={status} />}
-			{image && <PodCardImage src={image} alt={imageAlt || ""} />}
-			{description && <PodCardDescription>{description}</PodCardDescription>}
-			{children}
-		</StyledPodCard>
+		<div className="podcard">
+			<div className="flex justify-between items-end pb3 mb3 bb b--moon-gray">
+				<h2 className="mr4 mb0 f3 fw6 lh-title">{podname}</h2>
+				<Tag status={status} />
+			</div>
+			<div className="mb3 pa3 ba br2 dark-red bg-washed-yellow">
+				<h4 className="mb1 f4 fw6 lh-solid">Closing soon!</h4>
+				<p className="f5 lh-copy">
+					Please be aware, Name is closing soon. According to their posted hours, this food
+					cart is closing at: 00:00 PM
+				</p>
+			</div>
+			<img className="w-100" src={image} alt={alt} />
+			<p className="f5 lh-copy mt2 mb3">{description}</p>
+			<Button>Menu & More info</Button>
+		</div>
 	);
 }
 
