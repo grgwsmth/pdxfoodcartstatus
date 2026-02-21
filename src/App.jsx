@@ -10,7 +10,7 @@ function App() {
 			<main>
 				<Card>
 					<PodCard
-						podname="Frank's Delicious Fancy Really Cool Sandwiches"
+						podname="Frank's Really Good Sandwiches"
 						status="open"
 						image="/src/img/sample-cart.jpg"
 						alt="Sample food cart"

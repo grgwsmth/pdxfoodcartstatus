@@ -19,6 +19,56 @@ more customization, and for color palettes
 	--button-bg-color-pressed: #000;
 	--button-bg-color-disabled: #999;
 	--button-group-spacing: 0.5rem;
+
+	/* Semantic colors */
+	/* Alert: Info */
+	--color-alert-info-dark: #0f22ad;
+	--color-alert-info-light: #f6f9ff;
+	/* Alert: Success */
+	--color-alert-success-dark: #0d6c49;
+	--color-alert-success-light: #f0fff9;
+	/* Alert: Warning */
+	--color-alert-warning-dark: #a5080f;
+	--color-alert-warning-light: #fff2f3;
+}
+
+/* Generic SVG path color */
+svg.generic path {
+	fill: var(--text-color);
+}
+
+.alert {
+	margin-bottom: 1rem;
+	padding: 1rem 1rem;
+	border-width: 1px;
+	border-left-width: 0.5rem;
+	border-style: solid;
+	border-radius: 0.25rem;
+}
+
+.alert-info {
+	color: var(--color-alert-info-dark);
+	border-color: var(--color-alert-info-dark);
+	background-color: var(--color-alert-info-light);
+}
+
+.alert-success {
+	color: var(--color-alert-success-dark);
+	border-color: var(--color-alert-success-dark);
+	background-color: var(--color-alert-success-light);
+}
+
+.alert-warning {
+	color: var(--color-alert-warning-dark);
+	border-color: var(--color-alert-warning-dark);
+	background-color: var(--color-alert-warning-light);
+}
+
+.alert-info svg,
+.alert-success svg,
+.alert-warning svg {
+	width: 40px;
+	height: auto;
 }
 
 /* Button interactive states (used with Tachyons base classes) */
@@ -44,16 +94,20 @@ more customization, and for color palettes
 
 .card {
 	background-color: white;
-	box-shadow: 0 1px 8px 0 rgba(0, 0, 0, 0.1);
-	border-radius: 8px;
-	padding: 1rem;
+	-webkit-box-shadow: 0px 0px 10px 0px rgba(51, 9, 27, 0.25);
+	box-shadow: 0px 0px 10px 0px rgba(51, 9, 27, 0.25);
+	border-radius: 0.5rem;
+	padding: 1.5rem;
 	margin-bottom: 1.5rem;
 }
+/* mb3 pa4 bg-white shadow-1 br2 */
+
 .card__title-container {
 	display: flex;
 	margin-bottom: 1rem;
 	flex-direction: column;
 }
+
 @media (min-width: 650px) {
 	.card__title-container {
 		flex-direction: row;
