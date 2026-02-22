@@ -1,12 +1,15 @@
 import React from "react";
 import Header from "./components/Header";
+import Filters from "./components/Filters";
 import Card from "./components/Card";
 import PodCard from "./components/PodCard";
+import Footer from "./components/Footer";
 
 function App() {
 	return (
 		<div className="container">
 			<Header />
+			<Filters />
 			<main>
 				<Card>
 					<PodCard
@@ -18,7 +21,7 @@ function App() {
 					></PodCard>
 				</Card>
 			</main>
-			<footer>footer</footer>
+			<Footer />
 		</div>
 	);
 }

@@ -12,13 +12,9 @@ more customization, and for color palettes
 	--background-color: #f6f6f6;
 	--font-family: "Outfit", sans-serif;
 
-	/* Button colors */
-	/* Tachyons navy: 001b44 */
-	--button-bg-color-hovered: #001b44;
-	--button-bg-color-focused: #001b44;
-	--button-bg-color-pressed: #000;
-	--button-bg-color-disabled: #999;
-	--button-group-spacing: 0.5rem;
+	/* Primitive colors */
+	--primitive-color-text: #213547;
+	--primitive-color-background: #f6f6f6;
 
 	/* Semantic colors */
 	/* Alert: Info */
@@ -30,115 +26,22 @@ more customization, and for color palettes
 	/* Alert: Warning */
 	--color-alert-warning-dark: #a5080f;
 	--color-alert-warning-light: #fff2f3;
-}
 
-/* Generic SVG path color */
-svg.generic path {
-	fill: var(--text-color);
-}
+	/* Button colors */
+	/* Tachyons navy: 001b44 */
+	--button-bg-color-hovered: #001b44;
+	--button-bg-color-focused: #001b44;
+	--button-bg-color-pressed: #000;
+	--button-bg-color-disabled: #999;
+	--button-group-spacing: 0.5rem;
 
-.alert {
-	margin-bottom: 1rem;
-	padding: 1rem 1rem;
-	border-width: 1px;
-	border-left-width: 0.5rem;
-	border-style: solid;
-	border-radius: 0.25rem;
-}
-
-.alert-info {
-	color: var(--color-alert-info-dark);
-	border-color: var(--color-alert-info-dark);
-	background-color: var(--color-alert-info-light);
-}
-
-.alert-success {
-	color: var(--color-alert-success-dark);
-	border-color: var(--color-alert-success-dark);
-	background-color: var(--color-alert-success-light);
-}
-
-.alert-warning {
-	color: var(--color-alert-warning-dark);
-	border-color: var(--color-alert-warning-dark);
-	background-color: var(--color-alert-warning-light);
-}
-
-.alert-info svg,
-.alert-success svg,
-.alert-warning svg {
-	width: 40px;
-	height: auto;
-}
-
-/* Button interactive states (used with Tachyons base classes) */
-.button:hover {
-	background-color: var(--button-bg-color-hovered);
-}
-.button:focus,
-.button:focus-visible,
-.button:focus-within {
-	background-color: var(--button-bg-color-focused);
-}
-.button:active {
-	background-color: var(--button-bg-color-pressed);
-}
-.button:disabled {
-	background-color: var(--button-bg-color-disabled);
-}
-
-.button-group {
-	display: flex;
-	gap: var(--button-group-spacing);
-}
-
-.card {
-	background-color: white;
-	-webkit-box-shadow: 0px 0px 10px 0px rgba(51, 9, 27, 0.25);
-	box-shadow: 0px 0px 10px 0px rgba(51, 9, 27, 0.25);
-	border-radius: 0.5rem;
-	padding: 1.5rem;
-	margin-bottom: 1.5rem;
-}
-/* mb3 pa4 bg-white shadow-1 br2 */
-
-.card__title-container {
-	display: flex;
-	margin-bottom: 1rem;
-	flex-direction: column;
-}
-
-@media (min-width: 650px) {
-	.card__title-container {
-		flex-direction: row;
-		justify-content: space-between;
-		align-items: center;
-	}
-}
-.card__title-button {
-	margin-left: 0;
-	margin-top: 0.5rem;
-	text-align: left;
-}
-@media (min-width: 650px) {
-	.card__title-button {
-		margin-left: 1rem;
-		margin-top: 0;
-		text-align: right;
-	}
-}
-
-.select__container {
-	display: block;
-}
-.select__label {
-	display: block;
-	margin-bottom: 0.5rem;
-}
-.select__dropdown {
-	display: block;
-	padding: 0.25rem;
-	min-width: 200px;
+	/* Card */
+	--card-background-color: white;
+	--card-box-shadow: 0px 0px 10px 0px rgba(102, 102, 102, 0.2);
+	--card-border: 1px solid #ddd;
+	--card-border-radius: 0.5rem;
+	--card-padding: 2rem;
+	--card-margin: 0 0 1rem 0;
 }
 
 /* Basic resets */
@@ -185,4 +88,92 @@ body {
 	min-width: 375px;
 	margin: 0 auto;
 	text-align: left;
+}
+
+/* Generic SVG path color */
+svg.generic path {
+	fill: var(--text-color);
+}
+
+.alert {
+	margin-bottom: 1rem;
+	padding: 1rem 1rem;
+	border-width: 1px;
+	border-left-width: 0.5rem;
+	border-style: solid;
+	border-radius: 0.25rem;
+}
+
+.alert-info {
+	color: var(--color-alert-info-dark);
+	border-color: var(--color-alert-info-dark);
+	background-color: var(--color-alert-info-light);
+}
+
+.alert-success {
+	color: var(--color-alert-success-dark);
+	border-color: var(--color-alert-success-dark);
+	background-color: var(--color-alert-success-light);
+}
+
+.alert-warning {
+	color: var(--color-alert-warning-dark);
+	border-color: var(--color-alert-warning-dark);
+	background-color: var(--color-alert-warning-light);
+}
+
+.alert-info svg,
+.alert-success svg,
+.alert-warning svg {
+	width: 40px;
+	height: auto;
+}
+
+.cart-title-icon svg {
+	height: 34px;
+	width: auto;
+}
+
+/* Button interactive states (used with Tachyons base classes) */
+.button:hover {
+	background-color: var(--button-bg-color-hovered);
+}
+.button:focus,
+.button:focus-visible,
+.button:focus-within {
+	background-color: var(--button-bg-color-focused);
+}
+.button:active {
+	background-color: var(--button-bg-color-pressed);
+}
+.button:disabled {
+	background-color: var(--button-bg-color-disabled);
+}
+
+.button-group {
+	display: flex;
+	gap: var(--button-group-spacing);
+}
+
+.card {
+	background-color: var(--card-background-color);
+	-webkit-box-shadow: var(--card-box-shadow);
+	box-shadow: var(--card-box-shadow);
+	border: var(--card-border);
+	border-radius: var(--card-border-radius);
+	padding: var(--card-padding);
+	margin: var(--card-margin);
+}
+
+.select__container {
+	display: block;
+}
+.select__label {
+	display: block;
+	margin-bottom: 0.5rem;
+}
+.select__dropdown {
+	display: block;
+	padding: 0.25rem;
+	min-width: 200px;
 }

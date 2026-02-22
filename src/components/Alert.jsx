@@ -1,7 +1,7 @@
 import React from "react";
 import IconInfo from "./IconInfo";
 import IconSuccess from "./IconSuccess";
-import IconWarning from "./IconWarning";
+import IconAlarm from "./IconAlarm";
 
 function Alert({ variant, title, message }) {
 	const variantClass =
@@ -18,7 +18,7 @@ function Alert({ variant, title, message }) {
 		) : variant === "success" ? (
 			<IconSuccess className="alert-icon" />
 		) : variant === "warning" ? (
-			<IconWarning className="alert-icon" />
+			<IconAlarm className="alert-icon" />
 		) : (
 			<IconInfo className="alert-icon" />
 		);
