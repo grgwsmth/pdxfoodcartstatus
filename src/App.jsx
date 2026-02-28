@@ -1,15 +1,24 @@
-import React from "react";
+import React, { useState } from "react";
 import Header from "./components/Header";
 import Filters from "./components/Filters";
 import Card from "./components/Card";
+import PodHeader from "./components/PodHeader";
 import PodCard from "./components/PodCard";
 import Footer from "./components/Footer";
 
 function App() {
+	const [podTitle, setPodTitle] = useState("");
+	const [showFilters, setShowFilters] = useState(false);
+
 	return (
 		<div className="container">
 			<Header />
-			<Filters />
+			<Filters
+				onPodSelect={setPodTitle}
+				showFilters={showFilters}
+				onShowFiltersChange={setShowFilters}
+			/>
+			{showFilters && <PodHeader podTitle={podTitle} />}
 			<main>
 				<Card>
 					<PodCard

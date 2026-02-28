@@ -129,8 +129,8 @@ svg.generic path {
 	height: auto;
 }
 
-.cart-title-icon svg {
-	height: 34px;
+.title-icon svg {
+	height: 32px;
 	width: auto;
 }
 
@@ -165,15 +165,23 @@ svg.generic path {
 	margin: var(--card-margin);
 }
 
-.select__container {
+.select-container {
 	display: block;
 }
-.select__label {
+.select-label {
+	/*
 	display: block;
 	margin-bottom: 0.5rem;
+	*/
 }
-.select__dropdown {
+.select-dropdown {
+	/*
 	display: block;
 	padding: 0.25rem;
-	min-width: 200px;
+	min-width: 200px; 
+	*/
+}
+
+.button-link {
+	margin: 0;
 }
